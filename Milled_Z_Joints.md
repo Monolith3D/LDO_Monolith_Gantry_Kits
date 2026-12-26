@@ -29,8 +29,6 @@ Select the milled Z-joint option in [Monolith Builder](https://build.monolith3d.
 
 **M5 screws are reused from the gantry kit.**
 
-## Vendors
-
-See the [milled Z-joint kit vendors](README.md#milled-z-joint-kit).
+## [Where to buy →](https://monolith3d.xyz/#milled-z-joints)
 
 [Milled Z-joint kit photos](Images/README.md#milled-z-joint-kit)
