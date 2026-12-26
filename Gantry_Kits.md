@@ -72,9 +72,7 @@ For the separate X-rail recommendation, see the [toolhead design guidelines](htt
 
 Check the [batch notes](Docs/batch_notes.md) before assembly.
 
-## Vendors
-
-See the [gantry kit vendors](README.md#gantry-kits).
+## [Where to buy →](https://monolith3d.xyz/#gantry-kits)
 
 ## Photos and Renders
 
